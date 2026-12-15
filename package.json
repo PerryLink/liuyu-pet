@@ -1,0 +1,38 @@
+{
+  "name": "liuyu-pet",
+  "version": "0.0.1",
+  "description": "Famling / 留屿 — name reservation for the Famling companion platform.",
+  "license": "MIT",
+  "author": "PerryLink",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/liuyu-pet.git"
+  },
+  "homepage": "https://github.com/PerryLink/famling",
+  "bugs": {
+    "url": "https://github.com/PerryLink/liuyu-pet/issues"
+  },
+  "keywords": [
+    "famling",
+    "name-reservation",
+    "desktop-companion",
+    "dsh"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
